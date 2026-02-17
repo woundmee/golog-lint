@@ -1,7 +1,10 @@
 package main
 
-import "fmt"
+import (
+	"github.com/woundmee/golog-lint/pkg/analyzer"
+	"golang.org/x/tools/go/analysis/singlechecker"
+)
 
 func main() {
-	fmt.Println("hello")
+	singlechecker.Main(analyzer.Analyzer)
 }
